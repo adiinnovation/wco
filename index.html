@@ -1,32 +1,118 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Wayan Bean Global FZ. LLC — Connecting Coffee to the World</title>
-    <meta
-      name="description"
-      content="Connecting Coffee to the World — hand-selected specialty harvests, espresso blends, and export green coffee lots from Dubai, UAE."
-    />
-    <meta
-      property="og:title"
-      content="Wayan Bean Global FZ. LLC — Connecting Coffee to the World"
-    />
-    <meta
-      property="og:description"
-      content="Connecting Coffee to the World — hand-selected specialty harvests, espresso blends, and export green coffee lots from Dubai, UAE."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=PT+Sans:wght@400;700&family=Spline+Sans+Mono:wght@500&display=swap"
-      rel="stylesheet"
-    />
-  </head>
-  <body class="bg-light-surface-container-lowest text-light-on-surface font-body antialiased">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#21150f">
+  <meta name="description" content="Wayan Bean Global FZ. LLC — coffee bean trading, sourcing and procurement, and general trading in Dubai, UAE.">
+  <title>Wayan Bean | Connecting Coffee to the World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Wayan Bean home"><img src="assets/wayan-bean-logo-transparent.png" alt="Wayan Bean Global FZ. LLC"></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#products">Products</a>
+      <a href="#find-us">Find Us</a>
+      <a class="nav-cta" href="#contact">Contact Us <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-shade"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> WAYAN BEAN GLOBAL FZ. LLC</p>
+        <h1>Good coffee.<br><em>Global connections.</em></h1>
+        <p class="hero-intro">Bringing the world closer through carefully sourced coffee beans and trusted trading partnerships.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#products">Explore our products <span>↗</span></a>
+          <a class="text-link" href="#about">Discover Wayan Bean <span>→</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Coffee beans and freshly brewed coffee">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="bean bean-a"></div><div class="bean bean-b"></div><div class="bean bean-c"></div>
+        <div class="coffee-powder"></div>
+        <div class="cup-wrap"><div class="steam steam-one"></div><div class="steam steam-two"></div><div class="steam steam-three"></div><div class="cup"><div class="coffee-surface"></div></div><div class="cup-handle"></div><div class="saucer"></div></div>
+        <div class="art-caption"><span>01 / 03</span><span>From origin to opportunity</span></div>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="intro-section section-pad" id="about">
+      <div class="section-kicker reveal">01 — ABOUT WAYAN BEAN</div>
+      <div class="about-grid">
+        <div class="about-heading reveal"><h2>Connecting coffee<br>to the <em>world.</em></h2><div class="gold-rule"></div></div>
+        <div class="about-copy reveal">
+          <p class="lead">Wayan Bean Global FZ. LLC is a Dubai, UAE-based business focused on coffee bean trading and building dependable connections across the global marketplace.</p>
+          <p>We bring together product knowledge, sourcing capabilities and a relationship-first approach to help businesses connect with the products and partners they need. From coffee trading to procurement support and general trading, we aim to make every business connection meaningful.</p>
+          <a class="under-link" href="#contact">Let's work together <span>↗</span></a>
+        </div>
+      </div>
+      <div class="service-grid">
+        <article class="service-card reveal"><span class="service-number">01</span><div class="service-icon">◉</div><h3>Coffee Bean Trading</h3><p>Trading and supplying coffee beans for businesses seeking quality products and reliable supply relationships.</p></article>
+        <article class="service-card reveal"><span class="service-number">02</span><div class="service-icon">⌕</div><h3>Sourcing & Procurement</h3><p>Sourcing and procurement support to help identify suitable products, suppliers and purchasing opportunities.</p></article>
+        <article class="service-card reveal"><span class="service-number">03</span><div class="service-icon">↗</div><h3>General Trading</h3><p>Connecting buyers and suppliers across a broad range of general trading requirements.</p></article>
+      </div>
+    </section>
+
+    <section class="products-section section-pad" id="products">
+      <div class="products-top reveal"><div><div class="section-kicker">02 — OUR SELECTION</div><h2>Explore our <em>coffee.</em></h2></div><p>Discover our featured coffee selections. Contact us for product details, availability and trading enquiries.</p></div>
+      <div class="product-grid" id="productGrid"></div>
+      <p class="product-note">Looking for something specific? <a href="#contact">Tell us what you need ↗</a></p>
+    </section>
+
+    <section class="quote-band">
+      <div class="quote-bean"></div><p class="eyebrow">OUR APPROACH</p><h2>From the right source<br>to the right <em>connection.</em></h2><p>Building trusted relationships, one opportunity at a time.</p>
+    </section>
+
+    <section class="contact-section section-pad" id="find-us">
+      <div class="section-kicker reveal">03 — FIND US</div>
+      <div class="contact-layout">
+        <div class="contact-info reveal">
+          <h2>Let's start a<br><em>conversation.</em></h2>
+          <p>Reach out to discuss coffee products, sourcing requirements or general trading enquiries.</p>
+          <div class="contact-detail"><span class="detail-icon">⌖</span><div><small>LOCATION</small><strong>Dubai, United Arab Emirates</strong></div></div>
+          <div class="contact-detail"><span class="detail-icon">☎</span><div><small>MOBILE / WHATSAPP</small><a href="https://wa.me/8589900277" target="_blank" rel="noopener">+8589900277</a></div></div>
+          <div class="contact-detail"><span class="detail-icon">✉</span><div><small>EMAIL</small><a href="mailto:info@wayanbean.com">info@wayanbean.com</a><small class="edit-note">Replace with your business email in index.html if different.</small></div></div>
+          <div class="contact-detail"><span class="detail-icon">◎</span><div><small>WEBSITE</small><a href="https://www.wayanbean.com" target="_blank" rel="noopener">www.wayanbean.com</a><small class="edit-note">Replace if your website domain is different.</small></div></div>
+          <div class="map-placeholder"><span>⌖</span><div><strong>Dubai, UAE</strong><small>Wayan Bean Global FZ. LLC</small></div><a href="https://www.google.com/maps/search/?api=1&query=Dubai%2C+United+Arab+Emirates" target="_blank" rel="noopener">View on map ↗</a></div>
+        </div>
+        <div class="form-panel reveal" id="contact">
+          <p class="form-kicker">SEND AN ENQUIRY</p><h3>How can we help?</h3>
+          <p class="form-desc">Share a few details and we'll connect with you on WhatsApp.</p>
+          <form id="contactForm">
+            <div class="form-row"><label>Full name<input name="name" required placeholder="Your name"></label><label>Place / City<input name="place" required placeholder="Your city"></label></div>
+            <div class="form-row"><label>Country<input name="country" required placeholder="Your country"></label><label>Contact number<input name="contact" required type="tel" placeholder="+971 ..."></label></div>
+            <label>WhatsApp number<input name="whatsapp" required type="tel" placeholder="+971 ..."></label>
+            <label>Email address<input name="email" required type="email" placeholder="you@example.com"></label>
+            <label>Enquiry details<textarea name="details" rows="4" required placeholder="Tell us about your requirement..."></textarea></label>
+            <button class="button button-dark submit-button" type="submit">Send enquiry on WhatsApp <span>↗</span></button>
+            <p class="form-status" id="formStatus" aria-live="polite">Your message will open in WhatsApp for you to send.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main"><a href="#home" class="footer-logo"><img src="assets/wayan-bean-logo-transparent.png" alt="Wayan Bean Global FZ. LLC"></a>
+      <div class="footer-location"><small>FIND OUR WAY</small><strong>Dubai, United Arab Emirates</strong><a href="https://www.google.com/maps/search/?api=1&query=Dubai%2C+United+Arab+Emirates" target="_blank" rel="noopener">Get directions ↗</a></div>
+      <div class="footer-social"><small>FOLLOW ALONG</small><div class="social-links"><a href="#" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="fill-dot" cx="17.5" cy="6.8" r="1"></circle></svg></a><a href="#" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 21v-8h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.5c-.7-.1-1.8-.2-3-.2-3 0-5 1.8-5 5.2V9H7v4h3v8z"></path></svg></a><a href="#" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4M3.5 10h3v10h-3zM9 10h3v1.4c.5-.9 1.5-1.7 3.2-1.7 3.3 0 4 2.1 4 4.8V20h-3v-4.9c0-1.4 0-2.6-1.7-2.6s-2 1.2-2 2.5V20H9z"></path></svg></a><a href="https://wa.me/8589900277" aria-label="WhatsApp" title="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.2 9.2 0 0 0-7.9 13.9L3 21l4.8-1.1A9.3 9.3 0 1 0 12 2.5Zm0 16.8a7.5 7.5 0 0 1-3.8-1l-.3-.2-2.8.7.7-2.7-.2-.3A7.5 7.5 0 1 1 12 19.3Zm4.1-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.4.5.2.9.3 1.2.4.5.2 1 .1 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"></path></svg></a></div></div>
+    </div>
+    <div class="footer-bottom"><span>© <span id="year"></span> Wayan Bean Global FZ. LLC. All rights reserved.</span><a class="back-to-top" href="#top" aria-label="Back to top">Back to top <span aria-hidden="true">↑</span></a></div>
+  </footer>
+  <a class="floating-whatsapp" href="https://wa.me/8589900277?text=Hello%20Wayan%20Bean%2C%20I%27m%20interested%20in%20your%20coffee%20beans%20and%20trading%20services.%20Could%20you%20please%20share%20more%20information%3F" target="_blank" rel="noopener" aria-label="WhatsApp Wayan Bean about coffee beans and sourcing" title="Enquire about coffee beans and sourcing">
+    <span class="whatsapp-message"><strong>Need coffee beans or sourcing support?</strong><small>Chat with Wayan Bean</small></span>
+    <span class="whatsapp-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5a9.2 9.2 0 0 0-7.9 13.9L3 21l4.8-1.1A9.3 9.3 0 1 0 12 2.5Zm0 16.8a7.5 7.5 0 0 1-3.8-1l-.3-.2-2.8.7.7-2.7-.2-.3A7.5 7.5 0 1 1 12 19.3Zm4.1-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.8.9-.1.2-.3.2-.5.1-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.3.1-.5l.4-.4c.1-.1.2-.3.2-.4.1-.2 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.4.5.2.9.3 1.2.4.5.2 1 .1 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3Z"></path></svg></span>
+  </a>
+  <script src="script.js"></script>
+</body>
 </html>
